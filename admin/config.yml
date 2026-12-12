@@ -1,9 +1,8 @@
 # Replace the two values marked REPLACE before using the admin panel.
 backend:
   name: github
-  repo: "REPLACE-GITHUB-USERNAME/atlas-garage-demo"
+  repo: "DawnFang3/atlas-garage-demo"
   branch: main
-  base_url: "https://REPLACE-AUTH-WORKER.workers.dev"
 
 media_folder: images
 public_folder: /images
