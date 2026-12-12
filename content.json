@@ -2,7 +2,7 @@
   "site": {
     "name": "ATLAS",
     "tagline": "GARAGE DEMO",
-    "phone_display": "06 00 00 00 00",
+    "phone_display": "0611111111",
     "phone_intl": "212600000000",
     "address": "Adresse à remplacer",
     "rating": "5 ★",
@@ -49,5 +49,12 @@
       "text_en": "Experience with Audi, Porsche and other European brands."
     }
   ],
-  "brands": ["Audi", "Porsche", "Volkswagen", "BMW", "Mercedes-Benz", "Seat / Skoda"]
+  "brands": [
+    "Audi",
+    "Porsche",
+    "Volkswagen",
+    "BMW",
+    "Mercedes-Benz",
+    "Seat / Skoda"
+  ]
 }
