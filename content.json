@@ -1,0 +1,53 @@
+{
+  "site": {
+    "name": "ATLAS",
+    "tagline": "GARAGE DEMO",
+    "phone_display": "06 00 00 00 00",
+    "phone_intl": "212600000000",
+    "address": "Adresse à remplacer",
+    "rating": "5 ★",
+    "reviews": "100+",
+    "hours_short": "9h – 20h",
+    "hours_fr": "Lun–Ven : 9h – 20h · Samedi : ouvre à 9h",
+    "hours_en": "Mon–Fri: 9 AM – 8 PM · Saturday: opens 9 AM",
+    "banner_fr": "Site de démonstration – garage fictif, aucune donnée réelle",
+    "banner_en": "Demo site – fictional garage, no real data"
+  },
+  "hero": {
+    "title_fr": "Votre voiture entre de {{bonnes mains}} en ville.",
+    "title_en": "Your car in {{good hands}} in town.",
+    "text_fr": "Diagnostic électronique, entretien et réparation de voitures européennes. Un garage moderne, un travail transparent.",
+    "text_en": "Electronic diagnostics, servicing and repair for European cars. A modern garage, transparent work."
+  },
+  "services": [
+    {
+      "icon": "🖥️",
+      "title_fr": "Diagnostic électronique",
+      "title_en": "Electronic diagnostics",
+      "text_fr": "Lecture des codes défauts et analyse précise des pannes.",
+      "text_en": "Fault-code reading and precise analysis of breakdowns."
+    },
+    {
+      "icon": "🛢️",
+      "title_fr": "Entretien & vidange",
+      "title_en": "Servicing & oil change",
+      "text_fr": "Vidange, filtres, freins et révisions selon les préconisations constructeur.",
+      "text_en": "Oil, filters, brakes and services per manufacturer guidelines."
+    },
+    {
+      "icon": "🔧",
+      "title_fr": "Mécanique générale",
+      "title_en": "General mechanics",
+      "text_fr": "Suspension, échappement, distribution, embrayage et plus.",
+      "text_en": "Suspension, exhaust, timing, clutch and more."
+    },
+    {
+      "icon": "🚗",
+      "title_fr": "Voitures premium",
+      "title_en": "Premium cars",
+      "text_fr": "Expérience avec Audi, Porsche et autres marques européennes.",
+      "text_en": "Experience with Audi, Porsche and other European brands."
+    }
+  ],
+  "brands": ["Audi", "Porsche", "Volkswagen", "BMW", "Mercedes-Benz", "Seat / Skoda"]
+}
